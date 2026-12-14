@@ -11,6 +11,9 @@ Bu proje, SQL Server tabanlı bir personel kayıt ve yönetim sistemidir. Uygula
 - **İstatistikler:** Personel bilgilerine dayalı çeşitli istatistikleri görüntüleyebilirsiniz.
 - **Grafikler:** Personel verilerine dayalı grafiksel raporları inceleyebilirsiniz.
 
+<img width="960" height="759" alt="Ekran görüntüsü 2026-12-14 114506" src="https://github.com/user-attachments/assets/bc971b61-befa-4580-9fdf-218437d734c1" />
+
+
 ## Kullanılan Teknolojiler
 
 - **C# .NET Framework**
@@ -21,7 +24,8 @@ Bu proje, SQL Server tabanlı bir personel kayıt ve yönetim sistemidir. Uygula
 ## Kurulum
 
 1. **Depoyu Klonlayın:**
-    ```bash
+    ```bash![Uploading Ekran görüntüsü 2026-12-14 114506.png…]()
+
     git clone https://github.com/feritbulut/personel-kayit-sistemi.git
     ```
 
